@@ -1,0 +1,7 @@
+[2026-06-10 09:02:10.442 +02:00 INF] PaymentService starting with environment "Staging"
+[2026-06-10 09:02:11.037 +02:00 INF] Connected to payment provider "SandboxGateway"
+[2026-06-10 09:05:19.561 +02:00 INF] Processing payment request "pay_34819" for order "ord_12008"
+[2026-06-10 09:05:20.104 +02:00 INF] Payment request "pay_34819" authorized in 543 ms
+[2026-06-10 09:09:47.774 +02:00 WRN] Card verification required for payment request "pay_34822"
+[2026-06-10 09:10:33.218 +02:00 INF] Captured payment request "pay_34819"
+[2026-06-10 09:15:00.014 +02:00 INF] Health check completed with status "Healthy"

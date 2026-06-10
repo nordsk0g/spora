@@ -1,0 +1,7 @@
+[2026-06-09 12:00:00.019 +02:00 INF] ApiGateway starting with environment "Production"
+[2026-06-09 12:00:00.405 +02:00 INF] Now listening on "https://0.0.0.0:8443"
+[2026-06-09 12:20:12.619 +02:00 INF] HTTP GET "/api/health" responded 200 in 3.3412 ms
+[2026-06-09 12:22:45.371 +02:00 INF] HTTP POST "/api/orders" responded 201 in 238.4194 ms
+[2026-06-09 12:26:04.914 +02:00 WRN] HTTP GET "/api/orders/ord_11791" responded 401 in 8.1120 ms
+[2026-06-09 12:41:57.002 +02:00 INF] Refreshed downstream service discovery cache with 12 endpoints
+[2026-06-09 13:00:00.011 +02:00 INF] Health check completed with status "Healthy"

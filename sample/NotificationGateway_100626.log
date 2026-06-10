@@ -1,0 +1,7 @@
+[2026-06-10 10:00:00.101 +02:00 INF] NotificationGateway starting with environment "Production"
+[2026-06-10 10:00:00.639 +02:00 INF] Connected to SMTP relay "smtp-relay-01"
+[2026-06-10 10:03:22.417 +02:00 INF] Queued email notification "msg_78011" for user "user_449"
+[2026-06-10 10:03:22.997 +02:00 INF] Sent email notification "msg_78011" in 580 ms
+[2026-06-10 10:07:49.803 +02:00 WRN] SMS provider returned throttling response for notification "msg_78018"
+[2026-06-10 10:08:20.212 +02:00 INF] SMS notification "msg_78018" sent after retry
+[2026-06-10 10:15:00.009 +02:00 INF] Health check completed with status "Healthy"

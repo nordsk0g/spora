@@ -1,0 +1,7 @@
+[2026-06-09 10:00:00.075 +02:00 INF] NotificationGateway starting with environment "Production"
+[2026-06-09 10:00:00.551 +02:00 INF] Connected to SMTP relay "smtp-relay-01"
+[2026-06-09 11:22:03.118 +02:00 INF] Queued push notification "msg_77102" for device "dev_882"
+[2026-06-09 11:22:03.491 +02:00 INF] Sent push notification "msg_77102" in 373 ms
+[2026-06-09 13:41:29.203 +02:00 ERR] Failed to render template "PasswordReset"
+[2026-06-09 13:41:29.204 +02:00 ERR] System.InvalidOperationException: Missing template variable "ResetUrl"
+[2026-06-09 13:42:10.880 +02:00 INF] Template "PasswordReset" restored from cache

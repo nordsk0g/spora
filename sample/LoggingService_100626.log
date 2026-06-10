@@ -1,0 +1,7 @@
+[2026-06-10 08:14:03.122 +02:00 INF] LoggingService starting with environment "Development"
+[2026-06-10 08:14:03.418 +02:00 INF] Loaded configuration from appsettings.Development.json
+[2026-06-10 08:14:04.031 +02:00 INF] Listening for log ingestion batches on queue "log-events"
+[2026-06-10 08:15:11.882 +02:00 DBG] Accepted batch "b-1042" containing 250 events
+[2026-06-10 08:15:12.044 +02:00 INF] Persisted batch "b-1042" in 162 ms
+[2026-06-10 08:17:46.901 +02:00 WRN] Slow sink write detected; elapsed 1840 ms for target "archive"
+[2026-06-10 08:18:01.219 +02:00 INF] Health check completed with status "Healthy"

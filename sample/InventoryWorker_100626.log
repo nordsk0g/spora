@@ -1,0 +1,7 @@
+[2026-06-10 06:30:00.010 +02:00 INF] InventoryWorker starting with environment "Production"
+[2026-06-10 06:30:00.612 +02:00 INF] Scheduled reconciliation job "stock-reconcile" every 00:15:00
+[2026-06-10 06:45:01.208 +02:00 INF] Reconciliation job started for warehouse "STO-01"
+[2026-06-10 06:45:03.774 +02:00 INF] Reconciliation job completed; 1432 SKUs checked, 7 adjustments created
+[2026-06-10 07:00:01.144 +02:00 WRN] Negative available quantity detected for SKU "HDMI-2M-BLK"
+[2026-06-10 07:00:01.145 +02:00 INF] Queued correction event for SKU "HDMI-2M-BLK"
+[2026-06-10 07:15:03.559 +02:00 INF] Reconciliation job completed; 1429 SKUs checked, 0 adjustments created

@@ -1,0 +1,7 @@
+[2026-06-09 09:00:01.331 +02:00 INF] PaymentService starting with environment "Production"
+[2026-06-09 09:00:02.055 +02:00 INF] Connected to payment provider "PrimaryGateway"
+[2026-06-09 09:31:18.420 +02:00 ERR] Payment request "pay_34277" declined by provider with code "insufficient_funds"
+[2026-06-09 09:31:18.421 +02:00 INF] Marked order "ord_11882" as payment failed
+[2026-06-09 10:04:44.908 +02:00 INF] Payment request "pay_34291" authorized in 624 ms
+[2026-06-09 10:05:02.116 +02:00 INF] Captured payment request "pay_34291"
+[2026-06-09 10:30:00.021 +02:00 INF] Health check completed with status "Healthy"

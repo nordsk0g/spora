@@ -1,0 +1,7 @@
+[2026-06-09 06:30:00.017 +02:00 INF] InventoryWorker starting with environment "Production"
+[2026-06-09 06:45:00.994 +02:00 INF] Reconciliation job started for warehouse "STO-01"
+[2026-06-09 06:45:04.338 +02:00 INF] Reconciliation job completed; 1431 SKUs checked, 2 adjustments created
+[2026-06-09 08:15:01.077 +02:00 INF] Reconciliation job started for warehouse "GOT-02"
+[2026-06-09 08:15:06.660 +02:00 ERR] Failed to read stock ledger for warehouse "GOT-02"
+[2026-06-09 08:15:06.661 +02:00 ERR] System.Data.SqlClient.SqlException: Timeout expired
+[2026-06-09 08:16:02.110 +02:00 INF] Retry completed for warehouse "GOT-02"

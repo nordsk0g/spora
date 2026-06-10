@@ -1,0 +1,7 @@
+[2026-06-08 08:00:00.002 +02:00 INF] LoggingService starting with environment "Production"
+[2026-06-08 08:00:00.198 +02:00 INF] Registered sink "console"
+[2026-06-08 08:00:00.205 +02:00 INF] Registered sink "seq"
+[2026-06-08 08:00:00.217 +02:00 INF] Registered sink "archive"
+[2026-06-08 11:27:30.923 +02:00 DBG] Compacted in-memory queue; retained 128 active batches
+[2026-06-08 12:00:00.000 +02:00 INF] Health check completed with status "Healthy"
+[2026-06-08 16:42:11.447 +02:00 INF] Shutdown requested; draining pending batches

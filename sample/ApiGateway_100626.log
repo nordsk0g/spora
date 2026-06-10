@@ -1,0 +1,7 @@
+[2026-06-10 12:00:00.004 +02:00 INF] ApiGateway starting with environment "Production"
+[2026-06-10 12:00:00.381 +02:00 INF] Now listening on "https://0.0.0.0:8443"
+[2026-06-10 12:02:17.724 +02:00 INF] HTTP GET "/api/orders/ord_12008" responded 200 in 42.1034 ms
+[2026-06-10 12:02:20.187 +02:00 INF] HTTP POST "/api/payments" responded 202 in 118.7742 ms
+[2026-06-10 12:05:48.012 +02:00 WRN] HTTP GET "/api/inventory/HDMI-2M-BLK" responded 404 in 14.0198 ms
+[2026-06-10 12:11:03.663 +02:00 ERR] HTTP POST "/api/orders" responded 500 in 842.4451 ms
+[2026-06-10 12:11:03.664 +02:00 ERR] System.NullReferenceException: Object reference not set to an instance of an object

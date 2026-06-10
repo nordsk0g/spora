@@ -1,0 +1,7 @@
+[2026-06-09 07:58:44.015 +02:00 INF] LoggingService starting with environment "Production"
+[2026-06-09 07:58:44.208 +02:00 INF] Loaded configuration from appsettings.Production.json
+[2026-06-09 08:02:19.771 +02:00 INF] Accepted batch "b-9921" containing 500 events
+[2026-06-09 08:02:20.108 +02:00 INF] Persisted batch "b-9921" in 337 ms
+[2026-06-09 09:14:55.603 +02:00 ERR] Failed to write batch "b-9938" to sink "cold-storage"
+[2026-06-09 09:14:55.604 +02:00 ERR] System.TimeoutException: The operation timed out after 30000 ms
+[2026-06-09 09:15:26.113 +02:00 INF] Retry succeeded for batch "b-9938"

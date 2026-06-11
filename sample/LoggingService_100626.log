@@ -5,3 +5,4 @@
 [2026-06-10 08:15:12.044 +02:00 INF] Persisted batch "b-1042" in 162 ms
 [2026-06-10 08:17:46.901 +02:00 WRN] Slow sink write detected; elapsed 1840 ms for target "archive"
 [2026-06-10 08:18:01.219 +02:00 INF] Health check completed with status "Healthy"
+[2026-06-10 08:18:09.337 +02:00 DBG] Batch "b-1043" metadata service="ApiGateway" sourceHost="api-prod-03.internal.example" sourcePath="C:\Services\ApiGateway\logs\ApiGateway_100626.log" retentionPolicy="hot-7-days_cold-90-days_archive-365-days" tags="checkout,orders,payments,inventory,manual-wrap-test,long-line"

@@ -5,3 +5,4 @@
 [2026-06-10 12:05:48.012 +02:00 WRN] HTTP GET "/api/inventory/HDMI-2M-BLK" responded 404 in 14.0198 ms
 [2026-06-10 12:11:03.663 +02:00 ERR] HTTP POST "/api/orders" responded 500 in 842.4451 ms
 [2026-06-10 12:11:03.664 +02:00 ERR] System.NullReferenceException: Object reference not set to an instance of an object
+[2026-06-10 12:11:03.665 +02:00 DBG] Request context traceId="trc_01JZ7Z6FJ0M5X9E0H4NQ2T7C9A" correlationId="corr_checkout_ord_12008_pay_34819_inventory_HDMI_2M_BLK" userAgent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36" forwardedFor="203.0.113.41, 10.42.18.7, 10.42.19.12" route="/api/orders" tenant="northwind-retail-production"

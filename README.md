@@ -88,6 +88,30 @@ Run it with Wine:
 wine build/Spora.exe
 ```
 
+## Run Tests
+
+Build the project first:
+
+```bash
+./scripts/build.sh
+```
+
+Then run the test suite with CTest:
+
+```bash
+ctest --test-dir build --output-on-failure
+```
+
+When cross-building the Windows binaries on Linux, CMake registers the test
+executable through Wine if `wine` is available. If Wine is not installed, the
+`SporaTests` executable is still built, but it is not registered with CTest.
+
+On Windows, build with CMake or `scripts\build.ps1`, then run:
+
+```powershell
+ctest --test-dir build --output-on-failure
+```
+
 If Wine reports that Wine Mono is missing, install it with your package
 manager or accept Wine's prompt to install it. This application is native C++
 and does not use .NET, but Wine may still request Wine Mono while initializing

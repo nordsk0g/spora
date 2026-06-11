@@ -5,3 +5,4 @@
 [2026-06-10 09:09:47.774 +02:00 WRN] Card verification required for payment request "pay_34822"
 [2026-06-10 09:10:33.218 +02:00 INF] Captured payment request "pay_34819"
 [2026-06-10 09:15:00.014 +02:00 INF] Health check completed with status "Healthy"
+[2026-06-10 09:16:12.449 +02:00 INF] Provider response payload received for "pay_34823": {"provider":"SandboxGateway","authorizationCode":"AUTH-20260610-00034823-LONG-WRAP-CHECK","riskSignals":["velocity_check_passed","billing_address_partial_match","three_ds_challenge_completed"],"merchantDescriptor":"SPORA SAMPLE STORE STOCKHOLM SE","notes":"This sample line is intentionally long so the log viewer can be resized and checked for readable word wrapping without needing production data."}
